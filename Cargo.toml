@@ -1,0 +1,9 @@
+[package]
+name = "cellular-automata-agent"
+version = "0.1.0"
+description = "Agent behavior modeled as cellular automata rules with grid evolution, pattern detection, and customizable neighborhoods"
+repository = "https://github.com/SuperInstance/cellular-automata-agent"
+license = "MIT"
+edition = "2021"
+
+[dependencies]
